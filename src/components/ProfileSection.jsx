@@ -10,7 +10,8 @@ const ProfileSection = () => (
   >
     <Avatar
       alt="Profile"
-      src="https://placehold.co/300x300/1a202c/9ca3af?text=DT"
+      // src="https://placehold.co/300x300/1a202c/9ca3af?text=DT"
+      src="/profile.jpeg"
       sx={{
         width: 200,
         height: 200,
